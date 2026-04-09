@@ -1,0 +1,21 @@
+
+---
+
+# 📘 `data/game_rules.txt`
+
+```txt
+Tiki Topple: Island Dominion - Rule Assumptions
+
+1. All tokens begin in one stack.
+2. Only top 1–3 tokens can be interacted with.
+3. A player can:
+   - Move top 1, 2, or 3 tokens forward by 1
+   - Reorder top 2 or 3 tokens
+4. One action per turn.
+5. Game ends when:
+   - All tokens reach the end, OR
+   - Max turns are reached.
+6. Scoring is based on token ranking.
+7. Bonus mechanics:
+   - Random power-ups
+   - AI mode
